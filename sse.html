@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+  <body>
+    <h2>SSE Test</h2>
+    <pre id="output"></pre>
+
+   <script>
+  const sse = new EventSource("https://adbackend.click/api/v1/ad-schedule/sse/adCycle");
+  sse.onmessage = (e) => console.log("🔔", e.data);
+  sse.onerror = (e) => console.error("❌ SSE error", e);
+</script>
+
+  </body>
+</html>

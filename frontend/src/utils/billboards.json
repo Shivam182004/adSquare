@@ -1,0 +1,297 @@
+[
+  {
+    "id": "1345",
+    "title": "Treasure Island Mall...",
+    "location": "South Tulsogasj Indore",
+    "price": {
+      "Standard": "₹2,000/hr",
+      "Peak": "₹4,000/hr",
+      "Off_Peak": "₹2,000/hr"
+    },
+    "size": "12m x 8m",
+    "type": "LED",
+    "area": "South Tukoganj",
+    "views": "12,000",
+    "dates": [
+      {
+        "date": "2025-05-11",
+        "timeSlots": [
+          {
+            "id": "1",
+            "startTime": "9:00 AM",
+            "endTime": "12:00 PM",
+            "label": "Standard Hours",
+            "status": "booked"
+          },
+          {
+            "id": "2",
+            "startTime": "12:00 PM",
+            "endTime": "4:00 PM",
+            "label": "Standard Hours",
+            "status": "available"
+          },
+          {
+            "id": "3",
+            "startTime": "4:00 PM",
+            "endTime": "8:00 PM",
+            "label": "Peak Hours",
+            "status": "booked"
+          },
+          {
+            "id": "4",
+            "startTime": "8:00 PM",
+            "endTime": "12:00 AM",
+            "label": "Off-Peak Hours",
+            "status": "maintenance"
+          }
+        ]
+      },
+      {
+        "date": "2025-05-12",
+        "timeSlots": [
+          {
+            "id": "1",
+            "startTime": "9:00 AM",
+            "endTime": "12:00 PM",
+            "label": "Standard Hours",
+            "status": "available"
+          },
+          {
+            "id": "2",
+            "startTime": "12:00 PM",
+            "endTime": "4:00 PM",
+            "label": "Standard Hours",
+            "status": "booked"
+          },
+          {
+            "id": "3",
+            "startTime": "4:00 PM",
+            "endTime": "8:00 PM",
+            "label": "Peak Hours",
+            "status": "maintenance"
+          },
+          {
+            "id": "4",
+            "startTime": "8:00 PM",
+            "endTime": "12:00 AM",
+            "label": "Off-Peak Hours",
+            "status": "available"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1346",
+    "title": "Mall of India",
+    "location": "Delhi NCR",
+    "price": {
+      "Standard": "₹3,000/hr",
+      "Peak": "₹5,000/hr",
+      "Off_Peak": "₹2,500/hr"
+    },
+    "size": "14m x 10m",
+    "type": "Digital",
+    "area": "Noida",
+    "views": "20,000",
+    "dates": [
+      {
+        "date": "2025-05-13",
+        "timeSlots": [
+          {
+            "id": "1",
+            "startTime": "9:00 AM",
+            "endTime": "12:00 PM",
+            "label": "Standard Hours",
+            "status": "available"
+          },
+          {
+            "id": "2",
+            "startTime": "12:00 PM",
+            "endTime": "4:00 PM",
+            "label": "Standard Hours",
+            "status": "available"
+          },
+          {
+            "id": "3",
+            "startTime": "4:00 PM",
+            "endTime": "8:00 PM",
+            "label": "Peak Hours",
+            "status": "booked"
+          },
+          {
+            "id": "4",
+            "startTime": "8:00 PM",
+            "endTime": "12:00 AM",
+            "label": "Off-Peak Hours",
+            "status": "maintenance"
+          }
+        ]
+      },
+      {
+        "date": "2025-05-14",
+        "timeSlots": [
+          {
+            "id": "1",
+            "startTime": "9:00 AM",
+            "endTime": "12:00 PM",
+            "label": "Standard Hours",
+            "status": "booked"
+          },
+          {
+            "id": "2",
+            "startTime": "12:00 PM",
+            "endTime": "4:00 PM",
+            "label": "Standard Hours",
+            "status": "maintenance"
+          },
+          {
+            "id": "3",
+            "startTime": "4:00 PM",
+            "endTime": "8:00 PM",
+            "label": "Peak Hours",
+            "status": "available"
+          },
+          {
+            "id": "4",
+            "startTime": "8:00 PM",
+            "endTime": "12:00 AM",
+            "label": "Off-Peak Hours",
+            "status": "available"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1347",
+    "title": "City Center Mall",
+    "location": "Mumbai",
+    "price": {
+      "Standard": "₹2,500/hr",
+      "Peak": "₹4,500/hr",
+      "Off_Peak": "₹3,000/hr"
+    },
+    "size": "16m x 10m",
+    "type": "LED",
+    "area": "Andheri",
+    "views": "25,000",
+    "dates": [
+      {
+        "date": "2025-05-15",
+        "timeSlots": [
+          {
+            "id": "1",
+            "startTime": "9:00 AM",
+            "endTime": "12:00 PM",
+            "label": "Standard Hours",
+            "status": "booked"
+          },
+          {
+            "id": "2",
+            "startTime": "12:00 PM",
+            "endTime": "4:00 PM",
+            "label": "Standard Hours",
+            "status": "available"
+          },
+          {
+            "id": "3",
+            "startTime": "4:00 PM",
+            "endTime": "8:00 PM",
+            "label": "Peak Hours",
+            "status": "maintenance"
+          },
+          {
+            "id": "4",
+            "startTime": "8:00 PM",
+            "endTime": "12:00 AM",
+            "label": "Off-Peak Hours",
+            "status": "available"
+          }
+        ]
+      },
+      {
+        "date": "2025-05-16",
+        "timeSlots": [
+          {
+            "id": "1",
+            "startTime": "9:00 AM",
+            "endTime": "12:00 PM",
+            "label": "Standard Hours",
+            "status": "available"
+          },
+          {
+            "id": "2",
+            "startTime": "12:00 PM",
+            "endTime": "4:00 PM",
+            "label": "Standard Hours",
+            "status": "booked"
+          },
+          {
+            "id": "3",
+            "startTime": "4:00 PM",
+            "endTime": "8:00 PM",
+            "label": "Peak Hours",
+            "status": "available"
+          },
+          {
+            "id": "4",
+            "startTime": "8:00 PM",
+            "endTime": "12:00 AM",
+            "label": "Off-Peak Hours",
+            "status": "maintenance"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1348",
+    "title": "Vibrant City Mall",
+    "location": "Bangalore",
+    "price": {
+      "Standard": "₹3,200/hr",
+      "Peak": "₹4,800/hr",
+      "Off_Peak": "₹3,200/hr"
+    },
+    "size": "18m x 12m",
+    "type": "Digital",
+    "area": "MG Road",
+    "views": "30,000",
+    "dates": [
+      {
+        "date": "2025-05-17",
+        "timeSlots": [
+          {
+            "id": "1",
+            "startTime": "9:00 AM",
+            "endTime": "12:00 PM",
+            "label": "Standard Hours",
+            "status": "available"
+          },
+          {
+            "id": "2",
+            "startTime": "12:00 PM",
+            "endTime": "4:00 PM",
+            "label": "Standard Hours",
+            "status": "maintenance"
+          },
+          {
+            "id": "3",
+            "startTime": "4:00 PM",
+            "endTime": "8:00 PM",
+            "label": "Peak Hours",
+            "status": "available"
+          },
+          {
+            "id": "4",
+            "startTime": "8:00 PM",
+            "endTime": "12:00 AM",
+            "label": "Off-Peak Hours",
+            "status": "booked"
+          }
+        ]
+      }
+    ]
+  }
+]

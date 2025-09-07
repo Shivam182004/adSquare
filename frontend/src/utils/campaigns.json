@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "Summer Sale Promotion",
+    "status": "Active",
+    "amount": "₹45,000",
+    "dateRange": "1 Jun 2023 - 16 Jun 2023",
+    "locations": "Treasure Island Mall LED +1 more",
+    "adType": "Video",
+    "bookings": 2,
+    "stats": {
+      "impressions": "25,000",
+      "plays": "120",
+      "peakViews": "15,001"
+    }
+  },
+  {
+    "id": 2,
+    "title": "Monsoon Blast Campaign",
+    "status": "Scheduled",
+    "amount": "₹75,000",
+    "dateRange": "5 Jul 2023 - 25 Jul 2023",
+    "locations": "C21 Mall, LED Panel",
+    "adType": "Image",
+    "bookings": 1,
+    "stats": {
+      "impressions": "40,000",
+      "plays": "300",
+      "peakViews": "20,000"
+    }
+  },
+  {
+    "id": 3,
+    "title": "Independence Day Buzz",
+    "status": "Completed",
+    "amount": "₹60,000",
+    "dateRange": "10 Aug 2023 - 16 Aug 2023",
+    "locations": "Phoenix City Mall LED +2 more",
+    "adType": "Video",
+    "bookings": 3,
+    "stats": {
+      "impressions": "55,000",
+      "plays": "450",
+      "peakViews": "22,000"
+    }
+  },
+  {
+    "id": 4,
+    "title": "Festive Dhamaka",
+    "status": "Active",
+    "amount": "₹90,000",
+    "dateRange": "1 Oct 2023 - 20 Oct 2023",
+    "locations": "Malhar Mega Mall LED",
+    "adType": "GIF",
+    "bookings": 4,
+    "stats": {
+      "impressions": "70,000",
+      "plays": "620",
+      "peakViews": "35,500"
+    }
+  }
+]

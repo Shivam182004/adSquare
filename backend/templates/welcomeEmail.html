@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Welcome Email</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #f2f2f2;
+      font-family: Arial, sans-serif;
+    }
+    .container {
+      width: 100%;
+      background-color: #f2f2f2;
+      padding: 40px 0;
+    }
+    .email-content {
+      max-width: 600px;
+      margin: 0 auto;
+      background-color: #ffffff;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+    .header {
+      background-color: #ffffff; /* changed to white to match OTP theme */
+      color: #000000;
+      text-align: center;
+      padding: 20px;
+    }
+    .logo {
+      width: 100px;
+      margin: 0 auto 10px auto;
+      display: block;
+    }
+    h1 {
+      margin: 10px 0 0 0;
+      font-weight: 500;
+      font-size: 22px;
+      color: #000000;
+    }
+    .body {
+      padding: 30px;
+      color: #333333;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+    .button {
+      display: inline-block;
+      background-color: #000000;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 12px 24px;
+      border-radius: 4px;
+      font-weight: bold;
+      margin: 20px 0;
+    }
+    .footer {
+      text-align: center;
+      font-size: 12px;
+      color: #888888;
+      padding: 20px;
+      border-top: 1px solid #f2f2f2;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="email-content">
+      <div class="header">
+        <!-- Logo (same as OTP theme) -->
+        <img class="logo" src="https://res.cloudinary.com/dgc7xsrcx/image/upload/v1746878905/fggkxxuor22h53bkmn6x.png" alt="AdSquare Logo">
+        <h1>Welcome to AdSquare!</h1>
+      </div>
+      <div class="body">
+        <p>Hi <strong>{{ user_name }}</strong>,</p>
+        <p>Thank you for signing up! We're excited to have you on board.</p>
+        <p>Feel free to explore and get the most out of your experience with us.</p>
+        <a href="https://www.yourwebsite.com/login" class="button">Get Started</a>
+      </div>
+      <div class="footer">
+        &copy; 2025 AdSquare. All rights reserved.
+      </div>
+    </div>
+  </div>
+</body>
+</html>
